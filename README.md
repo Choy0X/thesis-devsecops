@@ -35,3 +35,7 @@ The [experiment directories](experiments) contain training configurations, evalu
 The [training record](experiments/training-record.md) summarizes the experimental runs and recipes. From the repository root, `python experiments/full_pair_scores.py` reproduces the full-pair and detection scores. With NumPy and SciPy installed, `python experiments/paired_uncertainty.py` reproduces the grouped intervals and paired checkpoint test.
 
 The [dated acceptance rule](notes/grounded_v40/PRE_DECLARED_RULE.md) records the criteria set before training. The count files beside it report mining yields by weakness class. Local dataset paths are omitted from the configuration copies. Raw mined code, blind-partition inputs, trained weights, and execution logs are held separately.
+
+## License
+
+The [MIT License](LICENSE) covers the author's original software. The author reserves the rights to the thesis text and figures. Third-party code, data and models retain their respective licenses.
