@@ -2,7 +2,7 @@
 
 This repository accompanies *AI-Driven Autonomous Vulnerability Detection, Proactive CVE Prediction, and Self-Patching Framework for Software Dependencies and Codebases*, a Computer Science BSc thesis by Zoubairy Marouane at the University of Debrecen.
 
-[Read the revised thesis](thesis/thesis.pdf). This is the 40-page revision prepared after the December 2026 supervisor review. The thesis describes the framework, the data mining and training procedures, the evaluation, and the use of AI tools.
+[Read the revised thesis](thesis/thesis.pdf). This 40-page Phase 2 manuscript incorporates the supervisor’s third revision report of 10 December 2026 and is prepared for the planned 2027 submission. The thesis describes the framework, the data mining and training procedures, the evaluation, and the use of AI tools.
 
 ## Run the desktop application
 
