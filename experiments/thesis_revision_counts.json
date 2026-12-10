@@ -1,0 +1,197 @@
+{
+  "historical_evidence_revision": "6b8bfd88f528",
+  "table_8_3": {
+    "cohort": "Non-repair views in the historical flow_proved scoring group. Each checkpoint was evaluated on 391 views before filtering.",
+    "definitions": {
+      "positive_flagged": "Valid finding on a labeled positive.",
+      "right_class": "Valid finding whose first reported violated invariant matches the expected first finding on a labeled positive.",
+      "clean_cleared": "Valid no_finding on a labeled clean view."
+    },
+    "origin_mapping": {
+      "upstream_fix": "Analyzer-proved upstream fixes",
+      "sanitiser_removal": "Synthetic twins",
+      "unsafe_substitution": "Synthetic twins",
+      "recovered_L": "LLM-recovered",
+      "recovered_D": "Other recovered"
+    },
+    "checkpoints": {
+      "v40a": {
+        "model": "Final model",
+        "public_view_metadata": "experiments/grounded_eval_v40a/scored_views.json",
+        "saved_generation_source": "experiments/grounded_eval_v40a/run_out/v40a_report.json",
+        "origins": {
+          "Analyzer-proved upstream fixes": {
+            "positive_flagged": {
+              "numerator": 41,
+              "denominator": 42
+            },
+            "right_class": {
+              "numerator": 40,
+              "denominator": 42
+            },
+            "clean_cleared": {
+              "numerator": 48,
+              "denominator": 57
+            }
+          },
+          "Synthetic twins": {
+            "positive_flagged": {
+              "numerator": 20,
+              "denominator": 24
+            },
+            "right_class": {
+              "numerator": 12,
+              "denominator": 24
+            },
+            "clean_cleared": {
+              "numerator": 21,
+              "denominator": 24
+            }
+          },
+          "LLM-recovered": {
+            "positive_flagged": {
+              "numerator": 18,
+              "denominator": 25
+            },
+            "right_class": {
+              "numerator": 15,
+              "denominator": 25
+            },
+            "clean_cleared": {
+              "numerator": 19,
+              "denominator": 27
+            }
+          },
+          "Other recovered": {
+            "positive_flagged": {
+              "numerator": 3,
+              "denominator": 5
+            },
+            "right_class": {
+              "numerator": 1,
+              "denominator": 5
+            },
+            "clean_cleared": {
+              "numerator": 3,
+              "denominator": 5
+            }
+          }
+        }
+      },
+      "v40b": {
+        "model": "Second training stage",
+        "public_view_metadata": "experiments/grounded_eval_v40b/scored_views.json",
+        "saved_generation_source": "experiments/grounded_eval_v40b/run_out/v40b_report.json",
+        "origins": {
+          "Analyzer-proved upstream fixes": {
+            "positive_flagged": {
+              "numerator": 39,
+              "denominator": 42
+            },
+            "right_class": {
+              "numerator": 39,
+              "denominator": 42
+            },
+            "clean_cleared": {
+              "numerator": 50,
+              "denominator": 57
+            }
+          },
+          "Synthetic twins": {
+            "positive_flagged": {
+              "numerator": 13,
+              "denominator": 24
+            },
+            "right_class": {
+              "numerator": 10,
+              "denominator": 24
+            },
+            "clean_cleared": {
+              "numerator": 21,
+              "denominator": 24
+            }
+          },
+          "LLM-recovered": {
+            "positive_flagged": {
+              "numerator": 12,
+              "denominator": 25
+            },
+            "right_class": {
+              "numerator": 11,
+              "denominator": 25
+            },
+            "clean_cleared": {
+              "numerator": 22,
+              "denominator": 27
+            }
+          },
+          "Other recovered": {
+            "positive_flagged": {
+              "numerator": 1,
+              "denominator": 5
+            },
+            "right_class": {
+              "numerator": 1,
+              "denominator": 5
+            },
+            "clean_cleared": {
+              "numerator": 4,
+              "denominator": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "figure_8_1": {
+    "source": "notes/grounded_v40/static_tools_vs_v40.json",
+    "cohort": "80 matched views: 40 vulnerable and 40 fixed. The denominator for each count is 40.",
+    "definitions": {
+      "vulnerable_flagged": "Vulnerable views flagged.",
+      "fixed_cleared": "Fixed views cleared.",
+      "pair_test": "Pairs whose vulnerable view was flagged and fixed view cleared.",
+      "right_class": "Vulnerable views flagged with a matching weakness class under the study scoring rule."
+    },
+    "analyzers": {
+      "semgrep_security": {
+        "vulnerable_flagged": 13,
+        "fixed_cleared": 36,
+        "pair_test": 9,
+        "right_class": 13
+      },
+      "semgrep_security_without_audit": {
+        "vulnerable_flagged": 1,
+        "fixed_cleared": 39,
+        "pair_test": 0,
+        "right_class": 1
+      },
+      "codeql_security_extended": {
+        "vulnerable_flagged": 0,
+        "fixed_cleared": 40,
+        "pair_test": 0,
+        "right_class": 0
+      }
+    }
+  },
+  "table_8_5": {
+    "source": "notes/grounded_v40/static_tools_vs_v40.md",
+    "cohort": "One Go and Rust project. Models reviewed 65 functions; static analyzers scanned the repository.",
+    "definitions": "Accepted is inapplicable to static analyzers. Displayed counts findings shown; verdict columns give their adjudicated status for these two analyzer runs.",
+    "analyzers": {
+      "semgrep_security": {
+        "accepted": null,
+        "displayed": 4,
+        "true": 0,
+        "uncertain": 0,
+        "false": 4
+      },
+      "codeql_security_extended": {
+        "accepted": null,
+        "displayed": 3,
+        "true": 0,
+        "uncertain": 0,
+        "false": 3
+      }
+    }
+  }
+}
